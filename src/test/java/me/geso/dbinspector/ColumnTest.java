@@ -19,7 +19,8 @@ public class ColumnTest extends TestBase {
 		assertEquals(java.sql.Types.INTEGER, column.getDataType());
 		assertEquals("id", column.getName());
 		assertEquals(1, column.getOrdinalPosition());
-		assertEquals(10, column.getSize());
+		// H2 2.x reports the precision of INTEGER in bits.
+		assertEquals(32, column.getSize());
 		assertEquals("INTEGER", column.getTypeName());
 		assertEquals(false, column.isNullable());
 		assertEquals(false, column.isAutoIncrement());

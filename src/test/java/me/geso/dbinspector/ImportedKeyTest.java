@@ -26,7 +26,7 @@ public class ImportedKeyTest extends TestBase {
 		assertEquals(1, key.getKeySequence());
 		assertEquals("test", key.getPrimaryKeyCatalog());
 		assertEquals("id", key.getPrimaryKeyColumn());
-		assertEquals("PRIMARY_KEY_7", key.getPrimaryKeyName());
+		assertEquals("CONSTRAINT_7", key.getPrimaryKeyName());
 		assertEquals("PUBLIC", key.getPrimaryKeySchema());
 		assertEquals("repository", key.getPrimaryKeyTable());
 		assertEquals(1, key.getUpdateRule());
