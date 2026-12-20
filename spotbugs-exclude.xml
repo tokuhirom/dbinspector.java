@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Detectors added after FindBugs 3.0 that do not fit this read-only JDBC metadata wrapper. -->
+<FindBugsFilter>
+	<Match>
+		<!-- Constructors read a ResultSet and may throw SQLException; the classes are not Serializable. -->
+		<Bug pattern="CT_CONSTRUCTOR_THROW" />
+	</Match>
+	<Match>
+		<!-- Holding the caller's Connection and returning the metadata lists is the point of the API. -->
+		<Bug pattern="EI_EXPOSE_REP,EI_EXPOSE_REP2" />
+	</Match>
+</FindBugsFilter>

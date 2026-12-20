@@ -1,0 +1,13 @@
+# tagpr configuration
+# https://github.com/Songmu/tagpr
+
+[tagpr]
+releaseBranch = master
+# Tags are plain versions such as 0.1.1.
+vPrefix = false
+# The version comes from the tag (release.yml runs versions:set), so there is no version file.
+versionFile = -
+labels = release
+# Immutable Releases: release.yml publishes to Maven Central first and creates the
+# GitHub release last, so tagpr only pushes the tag.
+release = false

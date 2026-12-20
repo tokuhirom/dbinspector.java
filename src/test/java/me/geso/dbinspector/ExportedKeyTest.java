@@ -28,7 +28,7 @@ public class ExportedKeyTest extends TestBase {
 		assertEquals(1, ek.getKeySequence());
 		assertEquals("test", ek.getPrimaryKeyCatalog());
 		assertEquals("id", ek.getPrimaryKeyColumn());
-		assertEquals("PRIMARY_KEY_A", ek.getPrimaryKeyName());
+		assertEquals("CONSTRAINT_A", ek.getPrimaryKeyName());
 		assertEquals("PUBLIC", ek.getPrimaryKeySchema());
 		assertEquals("branch", ek.getPrimaryKeyTable());
 		assertEquals(1, ek.getUpdateRule());

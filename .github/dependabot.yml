@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: maven
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # H2 2.3+ requires Java 11, but the tests must keep running on Java 8 (the library targets Java 8).
+      - dependency-name: "com.h2database:h2"
+        update-types: [ "version-update:semver-minor", "version-update:semver-major" ]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
